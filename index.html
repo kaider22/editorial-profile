@@ -3,25 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>PERSONAL EDITORIAL · 165cm / 43kg 自我简介</title>
-  <meta name="description" content="165cm · 43kg · 性格开朗能喝 · 情绪价值高 · 懂礼貌有分寸 · 善于聊天倾听 · 4K 国际名模风格个人简介" />
-  <meta property="og:title" content="PERSONAL EDITORIAL · 165cm / 43kg" />
-  <meta property="og:description" content="性格开朗能喝 · 情绪价值高 · 懂礼貌有分寸 · 善于聊天倾听" />
+  <title>COMP CARD · 国际标准模卡 | 165CM · 43KG</title>
+  <meta name="description" content="国际标准个人模卡 (Comp Card) · 165cm / 5'5&quot; · 43kg / 95lbs · 性格开朗能喝 · 情绪价值高 · 懂礼貌有分寸 · 善于聊天倾听 · 4K 超清大片" />
+  <meta property="og:title" content="COMP CARD · 国际标准模卡 | 165CM · 43KG" />
+  <meta property="og:description" content="性格开朗能喝 · 情绪价值高 · 懂礼貌有分寸 · 善于聊天倾听 · 4K 国际名模标准模卡" />
   <meta property="og:image" content="photos/look_03_lumiere_4k.jpg" />
   <style>
     :root {
-      --bg: #09090b;
-      --bg-elevated: #121215;
-      --bg-card: rgba(255, 255, 255, 0.03);
-      --border: rgba(255, 255, 255, 0.09);
-      --border-strong: rgba(212, 188, 146, 0.35);
-      --text: #f5f2eb;
-      --text-muted: #a19d94;
-      --text-dim: #6e6a63;
-      --gold: #d4bc92;
-      --gold-soft: rgba(212, 188, 146, 0.14);
+      --canvas: #f2f0ec;
+      --paper: #ffffff;
+      --ink: #0e0e0e;
+      --ink-secondary: #4a4a4a;
+      --ink-muted: #8a8782;
+      --line: #e4e1db;
+      --line-dark: #1a1a1a;
+      --accent: #9b825d;
+      --shadow: 0 24px 64px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.04);
       --serif: "Didot", "Bodoni MT", "Cormorant Garamond", "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
-      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      --sans: "Helvetica Neue", "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+    }
+
+    body.dark-studio {
+      --canvas: #0b0b0c;
+      --paper: #141416;
+      --ink: #f4f2ee;
+      --ink-secondary: #b9b5ad;
+      --ink-muted: #7e7a72;
+      --line: rgba(255, 255, 255, 0.1);
+      --line-dark: rgba(255, 255, 255, 0.28);
+      --accent: #d4bc92;
+      --shadow: 0 28px 80px rgba(0, 0, 0, 0.55);
     }
 
     * {
@@ -32,456 +43,177 @@
 
     html {
       scroll-behavior: smooth;
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: var(--sans);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
     }
 
     body {
-      background:
-        radial-gradient(circle at 80% 10%, rgba(212, 188, 146, 0.08), transparent 40%),
-        radial-gradient(circle at 15% 65%, rgba(212, 188, 146, 0.05), transparent 45%),
-        var(--bg);
-      color: var(--text);
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
       min-height: 100vh;
-      overflow-x: hidden;
-      line-height: 1.65;
+      transition: background 0.3s ease, color 0.3s ease;
     }
 
-    /* Subtle film grain overlay */
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 90;
-      opacity: 0.03;
-      background-image: radial-gradient(#ffffff 0.7px, transparent 0.7px);
-      background-size: 4px 4px;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    /* Top Masthead */
-    .topbar {
+    /* Studio Toolbar */
+    .toolbar {
       position: sticky;
       top: 0;
-      z-index: 50;
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      background: rgba(9, 9, 11, 0.72);
-      border-bottom: 1px solid var(--border);
+      z-index: 40;
+      background: color-mix(in srgb, var(--canvas) 86%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
     }
 
-    .topbar-inner {
-      max-width: 1240px;
+    .toolbar-inner {
+      max-width: 1280px;
       margin: 0 auto;
-      padding: 14px 24px;
+      padding: 12px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
+      flex-wrap: wrap;
     }
 
-    .brand {
+    .agency-mark {
       display: flex;
       align-items: baseline;
-      gap: 12px;
-      min-width: 0;
+      gap: 10px;
     }
 
-    .brand-title {
+    .agency-name {
       font-family: var(--serif);
-      font-size: 18px;
+      font-size: 16px;
       letter-spacing: 0.28em;
       font-weight: 500;
-      color: var(--text);
-      white-space: nowrap;
     }
 
-    .brand-sub {
-      font-size: 11px;
+    .agency-sub {
+      font-size: 10px;
       letter-spacing: 0.22em;
-      color: var(--gold);
+      color: var(--ink-muted);
       text-transform: uppercase;
-      white-space: nowrap;
     }
 
-    .nav-actions {
+    .view-tabs {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      padding: 6px 14px;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .tool-actions {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 8px;
     }
 
-    .pill-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--gold-soft);
-      color: var(--gold);
+    .action-btn {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      padding: 7px 13px;
       font-size: 11px;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-    }
-
-    .pill-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--gold);
-      box-shadow: 0 0 8px var(--gold);
-    }
-
-    .btn-ghost {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 7px 14px;
-      border-radius: 999px;
-      font-size: 12px;
-      letter-spacing: 0.08em;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: all 0.2s ease;
     }
 
-    .btn-ghost:hover {
-      border-color: var(--gold);
-      color: var(--gold);
-      background: rgba(212, 188, 146, 0.08);
+    .action-btn:hover {
+      border-color: var(--ink);
     }
 
-    /* Main Container */
-    .container {
-      max-width: 1240px;
+    .action-btn.primary {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .action-btn.primary:hover {
+      opacity: 0.86;
+    }
+
+    /* Main Workspace */
+    .stage {
+      max-width: 1280px;
       margin: 0 auto;
-      padding: 0 24px;
+      padding: 32px 24px 64px;
     }
 
-    /* Hero Editorial Section */
-    .hero {
-      padding: 48px 0 64px;
+    /* Two-Sided Comp Card Spread (Standard 5.5 x 8.5 Ratio) */
+    .comp-spread {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 48px;
-      align-items: center;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+      align-items: stretch;
     }
 
-    .hero-visual {
-      position: relative;
-      border-radius: 2px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: var(--bg-elevated);
-      aspect-ratio: 3 / 4;
-      cursor: zoom-in;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+    .comp-spread.single-front .card-back,
+    .comp-spread.single-back .card-front {
+      display: none;
     }
 
-    .hero-visual img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    .comp-spread.single-front,
+    .comp-spread.single-back {
+      grid-template-columns: minmax(0, 620px);
+      justify-content: center;
     }
 
-    .hero-visual:hover img {
-      transform: scale(1.03);
-    }
-
-    .hero-visual::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(9, 9, 11, 0) 60%, rgba(9, 9, 11, 0.68) 100%);
-      pointer-events: none;
-    }
-
-    .photo-tag {
-      position: absolute;
-      left: 20px;
-      bottom: 20px;
-      z-index: 2;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 11px;
-      letter-spacing: 0.18em;
-      color: rgba(245, 242, 235, 0.9);
-      text-transform: uppercase;
-    }
-
-    .photo-tag span.res {
-      padding: 3px 8px;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      backdrop-filter: blur(8px);
-      background: rgba(0, 0, 0, 0.35);
-      color: var(--gold);
-    }
-
-    .hero-copy {
+    .comp-card {
+      background: var(--paper);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--line);
+      padding: 26px;
       display: flex;
       flex-direction: column;
-      gap: 28px;
-    }
-
-    .eyebrow {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      font-size: 12px;
-      letter-spacing: 0.28em;
-      color: var(--gold);
-      text-transform: uppercase;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 36px;
-      height: 1px;
-      background: var(--gold);
-    }
-
-    .hero-title {
-      font-family: var(--serif);
-      font-size: clamp(36px, 5vw, 60px);
-      line-height: 1.15;
-      font-weight: 400;
-      letter-spacing: 0.04em;
-      color: var(--text);
-    }
-
-    .hero-title em {
-      font-style: italic;
-      color: var(--gold);
-      font-weight: 400;
-    }
-
-    .hero-desc {
-      font-size: 15px;
-      color: var(--text-muted);
-      line-height: 1.9;
-      max-width: 520px;
-    }
-
-    /* Comp Card Vitals Strip */
-    .vitals-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .vital-item {
-      padding: 18px 0;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .vital-item:nth-child(odd) {
-      padding-right: 20px;
-      border-right: 1px solid var(--border);
-    }
-
-    .vital-item:nth-child(even) {
-      padding-left: 24px;
-    }
-
-    .vital-item:nth-child(1),
-    .vital-item:nth-child(2) {
-      border-bottom: 1px solid var(--border);
-    }
-
-    .vital-label {
-      font-size: 11px;
-      letter-spacing: 0.22em;
-      color: var(--text-dim);
-      text-transform: uppercase;
-    }
-
-    .vital-value {
-      font-family: var(--serif);
-      font-size: 24px;
-      letter-spacing: 0.06em;
-      color: var(--text);
-    }
-
-    .vital-value small {
-      font-family: var(--sans);
-      font-size: 12px;
-      color: var(--gold);
-      margin-left: 4px;
-      letter-spacing: 0.12em;
-    }
-
-    /* CTA Buttons */
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      padding-top: 4px;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: var(--text);
-      color: #09090b;
-      padding: 13px 26px;
-      font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      border: 1px solid var(--text);
-      cursor: pointer;
-      transition: all 0.25s ease;
-    }
-
-    .btn-primary:hover {
-      background: var(--gold);
-      border-color: var(--gold);
-      transform: translateY(-1px);
-    }
-
-    .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: transparent;
-      color: var(--text);
-      padding: 13px 24px;
-      font-size: 13px;
-      letter-spacing: 0.12em;
-      border: 1px solid var(--border);
-      cursor: pointer;
-      transition: all 0.25s ease;
-    }
-
-    .btn-outline:hover {
-      border-color: var(--gold);
-      color: var(--gold);
-      transform: translateY(-1px);
-    }
-
-    /* Section Header */
-    .section {
-      padding: 64px 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .section-head {
-      display: flex;
-      align-items: flex-end;
       justify-content: space-between;
-      gap: 24px;
-      margin-bottom: 40px;
-      flex-wrap: wrap;
-    }
-
-    .section-kicker {
-      font-size: 11px;
-      letter-spacing: 0.26em;
-      color: var(--gold);
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-
-    .section-title {
-      font-family: var(--serif);
-      font-size: clamp(26px, 3.2vw, 38px);
-      font-weight: 400;
-      letter-spacing: 0.06em;
-    }
-
-    .section-note {
-      font-size: 13px;
-      color: var(--text-muted);
-      max-width: 380px;
-    }
-
-    /* Personality Pillars */
-    .traits-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
-
-    .trait-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      padding: 28px 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      transition: border-color 0.3s ease, transform 0.3s ease, background 0.3s ease;
-    }
-
-    .trait-card:hover {
-      border-color: var(--border-strong);
-      background: rgba(212, 188, 146, 0.04);
-      transform: translateY(-3px);
-    }
-
-    .trait-num {
-      font-family: var(--serif);
-      font-size: 13px;
-      letter-spacing: 0.22em;
-      color: var(--gold);
-    }
-
-    .trait-title {
-      font-size: 17px;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      color: var(--text);
-    }
-
-    .trait-body {
-      font-size: 13.5px;
-      color: var(--text-muted);
-      line-height: 1.8;
-    }
-
-    /* 4K Lookbook Gallery */
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      align-items: start;
-    }
-
-    .look-card {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      group: true;
-    }
-
-    .look-frame {
       position: relative;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: var(--bg-elevated);
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    .card-side-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      letter-spacing: 0.24em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    /* FRONT CARD (Cover Portrait) */
+    .front-frame {
+      position: relative;
+      width: 100%;
       aspect-ratio: 3 / 4;
+      overflow: hidden;
+      background: #161616;
       cursor: zoom-in;
     }
 
-    .look-card.tall .look-frame {
-      aspect-ratio: 2 / 3;
-    }
-
-    .look-frame img {
+    .front-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -489,72 +221,324 @@
       transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .look-frame:hover img {
-      transform: scale(1.04);
+    .front-frame:hover img {
+      transform: scale(1.025);
     }
 
-    .look-overlay {
+    .uhd-stamp {
       position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, transparent 60%, rgba(9, 9, 11, 0.72) 100%);
-      opacity: 0.85;
-      transition: opacity 0.3s ease;
+      top: 12px;
+      right: 12px;
+      padding: 4px 8px;
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      background: rgba(14, 14, 14, 0.72);
+      color: #f5f2eb;
+      backdrop-filter: blur(6px);
       pointer-events: none;
     }
 
-    .look-zoom-hint {
-      position: absolute;
-      top: 14px;
-      right: 14px;
-      padding: 5px 10px;
-      font-size: 11px;
-      letter-spacing: 0.14em;
-      color: var(--text);
-      background: rgba(9, 9, 11, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      backdrop-filter: blur(8px);
+    .front-footer {
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }
 
-    .look-meta {
+    .front-title-row {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
       gap: 12px;
-      padding-top: 2px;
+      border-bottom: 1px solid var(--line-dark);
+      padding-bottom: 10px;
     }
 
-    .look-name {
+    .model-masthead {
       font-family: var(--serif);
-      font-size: 18px;
-      letter-spacing: 0.08em;
-      color: var(--text);
-    }
-
-    .look-spec {
-      font-size: 11px;
-      letter-spacing: 0.16em;
-      color: var(--gold);
+      font-size: clamp(22px, 2.5vw, 30px);
+      letter-spacing: 0.22em;
+      font-weight: 400;
       text-transform: uppercase;
     }
 
-    .look-caption {
-      font-size: 13px;
-      color: var(--text-muted);
-      line-height: 1.7;
+    .edition-code {
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      white-space: nowrap;
     }
 
-    /* Footer */
-    .footer {
-      border-top: 1px solid var(--border);
-      padding: 40px 0 56px;
+    .front-quick-specs {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
       flex-wrap: wrap;
-      color: var(--text-dim);
+      justify-content: space-between;
+      gap: 8px 16px;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: var(--ink-secondary);
+      text-transform: uppercase;
+    }
+
+    .front-quick-specs strong {
+      color: var(--ink);
+      font-weight: 600;
+      margin-left: 4px;
+    }
+
+    /* BACK CARD (International Composite Grid + Full Specs) */
+    .back-composite {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .back-left {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .back-right {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .comp-photo {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #161616;
+      cursor: zoom-in;
+    }
+
+    .back-left .comp-photo {
+      aspect-ratio: 2 / 3;
+      min-height: 100%;
+    }
+
+    .back-right .comp-photo {
+      aspect-ratio: 3 / 4;
+    }
+
+    .comp-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .comp-photo:hover img {
+      transform: scale(1.03);
+    }
+
+    .photo-index {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      padding: 3px 7px;
+      font-size: 9px;
+      letter-spacing: 0.16em;
+      background: rgba(14, 14, 14, 0.72);
+      color: #f5f2eb;
+      text-transform: uppercase;
+    }
+
+    /* International Measurement & Profile Spec Table */
+    .back-specs {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .spec-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .spec-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .spec-k {
+      font-size: 9.5px;
+      letter-spacing: 0.2em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .spec-v {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+
+    .spec-v span {
+      font-weight: 400;
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-left: 2px;
+    }
+
+    .profile-notes {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .comp-tag {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      background: transparent;
+    }
+
+    .profile-statement {
+      font-size: 12.5px;
+      line-height: 1.75;
+      color: var(--ink-secondary);
+    }
+
+    .back-colophon {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 8px;
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    /* 4K Original Sheets Section */
+    .sheets-section {
+      margin-top: 52px;
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+    }
+
+    .sheets-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .sheets-title {
+      font-family: var(--serif);
+      font-size: 20px;
+      letter-spacing: 0.16em;
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+
+    .sheets-sub {
       font-size: 12px;
+      color: var(--ink-muted);
+      letter-spacing: 0.06em;
+    }
+
+    .sheets-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .sheet-item {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .sheet-thumb {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      background: #161616;
+      cursor: zoom-in;
+    }
+
+    .sheet-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+
+    .sheet-thumb:hover img {
+      transform: scale(1.03);
+    }
+
+    .sheet-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sheet-name {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .sheet-res {
+      font-size: 10.5px;
       letter-spacing: 0.12em;
+      color: var(--accent);
+    }
+
+    .sheet-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .sheet-btn {
+      flex: 1;
+      text-align: center;
+      padding: 7px 10px;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .sheet-btn:hover {
+      border-color: var(--ink);
+      background: var(--ink);
+      color: var(--paper);
     }
 
     /* Fullscreen 4K Lightbox */
@@ -562,8 +546,8 @@
       position: fixed;
       inset: 0;
       z-index: 100;
-      background: rgba(6, 6, 8, 0.96);
-      backdrop-filter: blur(14px);
+      background: rgba(10, 10, 11, 0.96);
+      backdrop-filter: blur(12px);
       display: none;
       flex-direction: column;
       align-items: center;
@@ -575,103 +559,89 @@
       display: flex;
     }
 
-    .lightbox-top {
+    .lb-top {
       position: fixed;
       top: 0;
       left: 0;
       right: 0;
       padding: 16px 24px;
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      background: linear-gradient(180deg, rgba(6, 6, 8, 0.9), transparent);
-      z-index: 102;
-    }
-
-    .lightbox-info {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .lightbox-title {
-      font-family: var(--serif);
-      font-size: 17px;
-      letter-spacing: 0.12em;
-      color: var(--text);
-    }
-
-    .lightbox-res {
-      font-size: 11px;
-      letter-spacing: 0.18em;
-      color: var(--gold);
-    }
-
-    .lightbox-controls {
-      display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
+      color: #f5f2eb;
+    }
+
+    .lb-title {
+      font-family: var(--serif);
+      font-size: 16px;
+      letter-spacing: 0.18em;
+    }
+
+    .lb-res {
+      font-size: 10.5px;
+      letter-spacing: 0.18em;
+      color: #d4bc92;
+      margin-top: 2px;
+    }
+
+    .lb-btns {
+      display: flex;
+      gap: 8px;
     }
 
     .lb-btn {
       background: rgba(255, 255, 255, 0.08);
-      color: var(--text);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      padding: 8px 14px;
-      font-size: 12px;
-      letter-spacing: 0.1em;
+      color: #f5f2eb;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 7px 14px;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-decoration: none;
       cursor: pointer;
-      transition: all 0.2s ease;
     }
 
     .lb-btn:hover {
-      border-color: var(--gold);
-      color: var(--gold);
+      border-color: #d4bc92;
+      color: #d4bc92;
     }
 
-    .lightbox-stage {
+    .lb-stage {
       max-width: 92vw;
-      max-height: 82vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 32px;
+      max-height: 80vh;
+      margin-top: 28px;
     }
 
-    .lightbox-stage img {
+    .lb-stage img {
       max-width: 100%;
-      max-height: 82vh;
+      max-height: 80vh;
       object-fit: contain;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.8);
+      display: block;
+      box-shadow: 0 24px 72px rgba(0, 0, 0, 0.75);
     }
 
-    .lightbox-nav {
+    .lb-nav {
       position: fixed;
       bottom: 20px;
       display: flex;
-      gap: 12px;
-      z-index: 102;
+      gap: 10px;
     }
 
     /* Toast */
     .toast {
       position: fixed;
-      bottom: 28px;
+      bottom: 26px;
       left: 50%;
-      transform: translateX(-50%) translateY(20px);
-      background: var(--text);
-      color: #09090b;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ink);
+      color: var(--paper);
       padding: 10px 20px;
-      font-size: 13px;
-      letter-spacing: 0.08em;
-      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.1em;
       opacity: 0;
       pointer-events: none;
-      transition: all 0.3s ease;
+      transition: all 0.25s ease;
       z-index: 120;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
     }
 
     .toast.show {
@@ -681,220 +651,270 @@
 
     /* Responsive */
     @media (max-width: 980px) {
-      .hero {
+      .comp-spread {
         grid-template-columns: 1fr;
-        gap: 32px;
-        padding: 28px 0 48px;
+        max-width: 620px;
+        margin: 0 auto;
       }
-      .traits-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .gallery-grid {
+      .sheets-grid {
         grid-template-columns: 1fr;
-        gap: 36px;
-      }
-      .look-card.tall .look-frame {
-        aspect-ratio: 3 / 4;
       }
     }
 
-    @media (max-width: 560px) {
-      .topbar-inner {
-        padding: 12px 16px;
+    @media (max-width: 600px) {
+      .toolbar-inner {
+        padding: 10px 14px;
       }
-      .brand-sub {
+      .agency-sub {
         display: none;
       }
-      .container {
-        padding: 0 16px;
+      .stage {
+        padding: 18px 14px 48px;
       }
-      .traits-grid {
-        grid-template-columns: 1fr;
+      .comp-card {
+        padding: 16px;
       }
-      .vital-value {
-        font-size: 20px;
+      .spec-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-      .hero-actions {
-        flex-direction: column;
-      }
-      .btn-primary,
-      .btn-outline {
+      .view-tabs {
         width: 100%;
+        justify-content: space-between;
+      }
+      .tab-btn {
+        flex: 1;
+        padding: 7px 6px;
+        font-size: 10px;
+      }
+      .tool-actions {
+        width: 100%;
+      }
+      .action-btn {
+        flex: 1;
+        text-align: center;
+      }
+    }
+
+    /* Print as Physical International Comp Card */
+    @media print {
+      .toolbar,
+      .sheets-section,
+      .uhd-stamp,
+      .photo-index,
+      .toast,
+      .lightbox {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+      .stage {
+        padding: 0 !important;
+        max-width: none !important;
+      }
+      .comp-spread {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 16px !important;
+      }
+      .comp-card {
+        box-shadow: none !important;
+        border: 1px solid #d8d5ce !important;
+        page-break-inside: avoid;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Bar -->
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <span class="brand-title">ATELIER PROFILE</span>
-        <span class="brand-sub">4K EDITORIAL · 2026</span>
+  <!-- Studio Control Bar -->
+  <header class="toolbar">
+    <div class="toolbar-inner">
+      <div class="agency-mark">
+        <span class="agency-name">COMP CARD</span>
+        <span class="agency-sub">INTERNATIONAL STANDARD · 4K</span>
       </div>
-      <div class="nav-actions">
-        <span class="pill-badge"><span class="pill-dot"></span>4K UHD</span>
-        <button class="btn-ghost" onclick="copyLink()">分享链接</button>
+
+      <div class="view-tabs" role="tablist" aria-label="模卡视图切换">
+        <button class="tab-btn active" onclick="setView('spread', this)">双面模卡</button>
+        <button class="tab-btn" onclick="setView('front', this)">正面主卡</button>
+        <button class="tab-btn" onclick="setView('back', this)">背面拼版</button>
+      </div>
+
+      <div class="tool-actions">
+        <button class="action-btn" onclick="toggleTheme()" id="themeBtn">暗夜影棚</button>
+        <button class="action-btn" onclick="window.print()">打印 / PDF</button>
+        <button class="action-btn primary" onclick="copyShare()">复制链接</button>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <!-- Hero Editorial Split -->
-    <section class="hero">
-      <div class="hero-visual" onclick="openLightbox(2)">
-        <img src="photos/look_03_lumiere_4k.jpg" alt="4K 国际名模质感特写大片" />
-        <div class="photo-tag">
-          <span>LOOK 03 · LUMIÈRE</span>
-          <span class="res">2880 × 3840 · 4K</span>
-        </div>
-      </div>
+  <main class="stage">
+    <!-- International Two-Sided Composite Card -->
+    <section class="comp-spread" id="compSpread">
 
-      <div class="hero-copy">
-        <div class="eyebrow">PERSONAL COMP CARD · 自我简介</div>
-        <h1 class="hero-title">
-          明媚有度，<br />
-          <em>自在生光</em>
-        </h1>
-        <p class="hero-desc">
-          身高 <strong>165cm</strong>、体重 <strong>43kg</strong>。性格开朗大方、酒量在线，聚会氛围从不冷场；自带高情绪价值，懂得倾听也善于聊天，待人懂礼貌、处事有分寸，在松弛感与分寸感之间恰到好处。
-        </p>
-
-        <div class="vitals-grid">
-          <div class="vital-item">
-            <span class="vital-label">HEIGHT / 身高</span>
-            <span class="vital-value">165<small>CM</small></span>
-          </div>
-          <div class="vital-item">
-            <span class="vital-label">WEIGHT / 体重</span>
-            <span class="vital-value">43<small>KG</small></span>
-          </div>
-          <div class="vital-item">
-            <span class="vital-label">PERSONALITY / 性格</span>
-            <span class="vital-value">开朗能喝</span>
-          </div>
-          <div class="vital-item">
-            <span class="vital-label">PRESENCE / 气质</span>
-            <span class="vital-value">高情绪价值</span>
-          </div>
-        </div>
-
-        <div class="hero-actions">
-          <a class="btn-primary" href="#lookbook">浏览 4K 时尚大片</a>
-          <button class="btn-outline" onclick="copyIntro()">复制自我简介文案</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Personality Pillars -->
-    <section class="section" id="traits">
-      <div class="section-head">
+      <!-- FRONT SIDE (Cover Portrait) -->
+      <article class="comp-card card-front">
         <div>
-          <div class="section-kicker">SIGNATURE TRAITS · 个人特质</div>
-          <h2 class="section-title">关于我的四个关键词</h2>
+          <div class="card-side-label">
+            <span>FRONT · COVER SHEET</span>
+            <span>4K EDITORIAL</span>
+          </div>
+          <div class="front-frame" onclick="openLightbox(2)">
+            <img src="photos/look_03_lumiere_4k.jpg" alt="国际标准模卡正面主图 4K" />
+            <span class="uhd-stamp">4K · 2880×3840</span>
+          </div>
         </div>
-        <p class="section-note">既有明媚热烈的氛围感，也有细腻从容的陪伴力。</p>
-      </div>
 
-      <div class="traits-grid">
-        <article class="trait-card">
-          <div class="trait-num">01 / VIBE</div>
-          <h3 class="trait-title">性格开朗 · 能喝尽兴</h3>
-          <p class="trait-body">大方直率、不扭捏，微醺小酌或朋友欢聚都能轻松融入，自带明媚磁场。</p>
-        </article>
-        <article class="trait-card">
-          <div class="trait-num">02 / WARMTH</div>
-          <h3 class="trait-title">高情绪价值</h3>
-          <p class="trait-body">细腻共情、正向回应，相处舒适无压力，把日常相处变成轻松愉悦的体验。</p>
-        </article>
-        <article class="trait-card">
-          <div class="trait-num">03 / GRACE</div>
-          <h3 class="trait-title">懂礼貌 · 有分寸</h3>
-          <p class="trait-body">尊重彼此边界，进退得体、言行有度，既有亲和力也保有恰如其分的质感。</p>
-        </article>
-        <article class="trait-card">
-          <div class="trait-num">04 / DIALOGUE</div>
-          <h3 class="trait-title">善于聊天 · 懂得倾听</h3>
-          <p class="trait-body">接得住话题与笑点，也愿意耐心倾听你的故事，聊天有回应、相处有温度。</p>
-        </article>
-      </div>
-    </section>
+        <div class="front-footer">
+          <div class="front-title-row">
+            <h1 class="model-masthead">PORTFOLIO</h1>
+            <span class="edition-code">NO. 2026 / UHD</span>
+          </div>
+          <div class="front-quick-specs">
+            <span>HEIGHT<strong>165 CM / 5'5"</strong></span>
+            <span>WEIGHT<strong>43 KG / 95 LBS</strong></span>
+            <span>STYLE<strong>明媚开朗 · 高情绪价值</strong></span>
+          </div>
+        </div>
+      </article>
 
-    <!-- 4K Editorial Lookbook -->
-    <section class="section" id="lookbook">
-      <div class="section-head">
+      <!-- BACK SIDE (Composite Grid + Official Measurements & Intro) -->
+      <article class="comp-card card-back">
         <div>
-          <div class="section-kicker">4K EDITORIAL LOOKBOOK · 国际名模画册</div>
-          <h2 class="section-title">4K 超清个人大片</h2>
+          <div class="card-side-label">
+            <span>BACK · COMPOSITE SHEET</span>
+            <span>FULL / HALF / CLOSE-UP</span>
+          </div>
+
+          <div class="back-composite">
+            <div class="back-left">
+              <div class="comp-photo" onclick="openLightbox(0)">
+                <img src="photos/look_01_atelier_4k.jpg" alt="全身比例图 4K" />
+                <span class="photo-index">01 · FULL LENGTH</span>
+              </div>
+            </div>
+            <div class="back-right">
+              <div class="comp-photo" onclick="openLightbox(1)">
+                <img src="photos/look_02_salon_4k.jpg" alt="半身气质图 4K" />
+                <span class="photo-index">02 · EDITORIAL</span>
+              </div>
+              <div class="comp-photo" onclick="openLightbox(2)">
+                <img src="photos/look_03_lumiere_4k.jpg" alt="面部特写图 4K" />
+                <span class="photo-index">03 · BEAUTY</span>
+              </div>
+            </div>
+          </div>
         </div>
-        <p class="section-note">点击任意照片可全屏查看 4K 原图细节，并支持一键保存。</p>
-      </div>
 
-      <div class="gallery-grid">
-        <article class="look-card tall">
-          <div class="look-frame" onclick="openLightbox(0)">
-            <img src="photos/look_01_atelier_4k.jpg" alt="LOOK 01 ATELIER 全身大片" loading="lazy" />
-            <div class="look-overlay"></div>
-            <span class="look-zoom-hint">4K 查看</span>
+        <div class="back-specs">
+          <div class="spec-strip">
+            <div class="spec-cell">
+              <span class="spec-k">HEIGHT 身高</span>
+              <span class="spec-v">165 <span>CM / 5'5"</span></span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-k">WEIGHT 体重</span>
+              <span class="spec-v">43 <span>KG / 95LBS</span></span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-k">HAIR 发色</span>
+              <span class="spec-v">DARK BROWN</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-k">EYES 瞳色</span>
+              <span class="spec-v">DARK BROWN</span>
+            </div>
           </div>
-          <div class="look-meta">
-            <h3 class="look-name">LOOK 01 · ATELIER</h3>
-            <span class="look-spec">2560 × 3840</span>
-          </div>
-          <p class="look-caption">极简工业风秀场空间，纤细修长比例与利落街头高定质感。</p>
-        </article>
 
-        <article class="look-card">
-          <div class="look-frame" onclick="openLightbox(1)">
-            <img src="photos/look_02_salon_4k.jpg" alt="LOOK 02 SALON 复古优雅大片" loading="lazy" />
-            <div class="look-overlay"></div>
-            <span class="look-zoom-hint">4K 查看</span>
+          <div class="profile-notes">
+            <div class="tag-row">
+              <span class="comp-tag">性格开朗能喝</span>
+              <span class="comp-tag">情绪价值高</span>
+              <span class="comp-tag">懂礼貌有分寸</span>
+              <span class="comp-tag">善于聊天倾听</span>
+            </div>
+            <p class="profile-statement">
+              165cm / 43kg。性格开朗大方、酒量在线，聚会相处轻松自然；情绪价值高，善于聊天也懂得倾听，待人懂礼貌、处事有分寸。
+            </p>
           </div>
-          <div class="look-meta">
-            <h3 class="look-name">LOOK 02 · SALON</h3>
-            <span class="look-spec">2880 × 3840</span>
-          </div>
-          <p class="look-caption">法式暖调沙龙光影，温润松弛的气质与优雅有度的从容感。</p>
-        </article>
 
-        <article class="look-card">
-          <div class="look-frame" onclick="openLightbox(2)">
-            <img src="photos/look_03_lumiere_4k.jpg" alt="LOOK 03 LUMIÈRE 杂志美妆特写" loading="lazy" />
-            <div class="look-overlay"></div>
-            <span class="look-zoom-hint">4K 查看</span>
+          <div class="back-colophon">
+            <span>INTERNATIONAL COMP CARD FORMAT</span>
+            <span style="cursor:pointer; text-decoration:underline;" onclick="copyIntro()">复制自我简介</span>
           </div>
-          <div class="look-meta">
-            <h3 class="look-name">LOOK 03 · LUMIÈRE</h3>
-            <span class="look-spec">2880 × 3840</span>
-          </div>
-          <p class="look-caption">落日金光建筑光影，国际杂志封面级精致五官与高级质感。</p>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
 
-    <footer class="footer">
-      <span>PERSONAL EDITORIAL · 165CM / 43KG</span>
-      <span>4K ULTRA HD EDITION · 2026</span>
-    </footer>
+    <!-- 4K Master Plates Download & Inspection -->
+    <section class="sheets-section">
+      <div class="sheets-head">
+        <h2 class="sheets-title">4K MASTER PLATES · 模卡原图画册</h2>
+        <span class="sheets-sub">点击图片全屏检视 4K 细节，或直接保存高清原图</span>
+      </div>
+
+      <div class="sheets-grid">
+        <div class="sheet-item">
+          <div class="sheet-thumb" onclick="openLightbox(0)">
+            <img src="photos/look_01_atelier_4k.jpg" alt="01 Full Length 4K" loading="lazy" />
+          </div>
+          <div class="sheet-meta">
+            <span class="sheet-name">01 · FULL LENGTH 全身</span>
+            <span class="sheet-res">2560 × 3840 · 4K</span>
+          </div>
+          <div class="sheet-actions">
+            <button class="sheet-btn" onclick="openLightbox(0)">4K 预览</button>
+            <a class="sheet-btn" href="photos/look_01_atelier_4k.jpg" download="compcard_01_full_4k.jpg">保存原图</a>
+          </div>
+        </div>
+
+        <div class="sheet-item">
+          <div class="sheet-thumb" onclick="openLightbox(1)">
+            <img src="photos/look_02_salon_4k.jpg" alt="02 Editorial Portrait 4K" loading="lazy" />
+          </div>
+          <div class="sheet-meta">
+            <span class="sheet-name">02 · EDITORIAL 半身</span>
+            <span class="sheet-res">2880 × 3840 · 4K</span>
+          </div>
+          <div class="sheet-actions">
+            <button class="sheet-btn" onclick="openLightbox(1)">4K 预览</button>
+            <a class="sheet-btn" href="photos/look_02_salon_4k.jpg" download="compcard_02_editorial_4k.jpg">保存原图</a>
+          </div>
+        </div>
+
+        <div class="sheet-item">
+          <div class="sheet-thumb" onclick="openLightbox(2)">
+            <img src="photos/look_03_lumiere_4k.jpg" alt="03 Beauty Close-up 4K" loading="lazy" />
+          </div>
+          <div class="sheet-meta">
+            <span class="sheet-name">03 · BEAUTY 特写</span>
+            <span class="sheet-res">2880 × 3840 · 4K</span>
+          </div>
+          <div class="sheet-actions">
+            <button class="sheet-btn" onclick="openLightbox(2)">4K 预览</button>
+            <a class="sheet-btn" href="photos/look_03_lumiere_4k.jpg" download="compcard_03_beauty_4k.jpg">保存原图</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Fullscreen 4K Lightbox -->
   <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
-    <div class="lightbox-top">
-      <div class="lightbox-info">
-        <span class="lightbox-title" id="lbTitle">LOOK 01 · ATELIER</span>
-        <span class="lightbox-res" id="lbRes">2560 × 3840 · 4K ULTRA HD</span>
+    <div class="lb-top">
+      <div>
+        <div class="lb-title" id="lbTitle">01 · FULL LENGTH</div>
+        <div class="lb-res" id="lbRes">2560 × 3840 · 4K UHD</div>
       </div>
-      <div class="lightbox-controls">
-        <a class="lb-btn" id="lbDownload" href="#" download>保存 4K 原图</a>
+      <div class="lb-btns">
+        <a class="lb-btn" id="lbDl" href="#" download>保存 4K 原图</a>
         <button class="lb-btn" onclick="closeLightbox()">关闭 ✕</button>
       </div>
     </div>
-    <div class="lightbox-stage">
-      <img id="lbImg" src="" alt="4K Preview" />
+    <div class="lb-stage">
+      <img id="lbImg" src="" alt="4K Plate" />
     </div>
-    <div class="lightbox-nav">
+    <div class="lb-nav">
       <button class="lb-btn" onclick="stepLightbox(-1)">← 上一张</button>
       <button class="lb-btn" onclick="stepLightbox(1)">下一张 →</button>
     </div>
@@ -903,31 +923,45 @@
   <div class="toast" id="toast">已复制</div>
 
   <script>
-    const looks = [
+    const plates = [
       {
         src: "photos/look_01_atelier_4k.jpg",
-        title: "LOOK 01 · ATELIER",
+        title: "01 · FULL LENGTH / 全身比例",
         res: "2560 × 3840 · 4K ULTRA HD",
-        filename: "look_01_atelier_4k.jpg"
+        file: "compcard_01_full_4k.jpg"
       },
       {
         src: "photos/look_02_salon_4k.jpg",
-        title: "LOOK 02 · SALON",
+        title: "02 · EDITORIAL / 气质半身",
         res: "2880 × 3840 · 4K ULTRA HD",
-        filename: "look_02_salon_4k.jpg"
+        file: "compcard_02_editorial_4k.jpg"
       },
       {
         src: "photos/look_03_lumiere_4k.jpg",
-        title: "LOOK 03 · LUMIÈRE",
+        title: "03 · BEAUTY / 封面特写",
         res: "2880 × 3840 · 4K ULTRA HD",
-        filename: "look_03_lumiere_4k.jpg"
+        file: "compcard_03_beauty_4k.jpg"
       }
     ];
 
-    let currentIdx = 0;
+    let cur = 0;
+
+    function setView(mode, btn) {
+      const spread = document.getElementById("compSpread");
+      spread.classList.remove("single-front", "single-back");
+      if (mode === "front") spread.classList.add("single-front");
+      if (mode === "back") spread.classList.add("single-back");
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    function toggleTheme() {
+      const dark = document.body.classList.toggle("dark-studio");
+      document.getElementById("themeBtn").textContent = dark ? "画廊白底" : "暗夜影棚";
+    }
 
     function openLightbox(idx) {
-      currentIdx = idx;
+      cur = idx;
       renderLightbox();
       document.getElementById("lightbox").classList.add("open");
       document.body.style.overflow = "hidden";
@@ -938,24 +972,23 @@
       document.body.style.overflow = "";
     }
 
-    function stepLightbox(delta) {
-      currentIdx = (currentIdx + delta + looks.length) % looks.length;
+    function stepLightbox(d) {
+      cur = (cur + d + plates.length) % plates.length;
       renderLightbox();
     }
 
     function renderLightbox() {
-      const item = looks[currentIdx];
-      document.getElementById("lbImg").src = item.src;
-      document.getElementById("lbTitle").textContent = item.title;
-      document.getElementById("lbRes").textContent = item.res;
-      const dl = document.getElementById("lbDownload");
-      dl.href = item.src;
-      dl.download = item.filename;
+      const p = plates[cur];
+      document.getElementById("lbImg").src = p.src;
+      document.getElementById("lbTitle").textContent = p.title;
+      document.getElementById("lbRes").textContent = p.res;
+      const dl = document.getElementById("lbDl");
+      dl.href = p.src;
+      dl.download = p.file;
     }
 
-    document.addEventListener("keydown", (e) => {
-      const lb = document.getElementById("lightbox");
-      if (!lb.classList.contains("open")) return;
+    document.addEventListener("keydown", e => {
+      if (!document.getElementById("lightbox").classList.contains("open")) return;
       if (e.key === "Escape") closeLightbox();
       if (e.key === "ArrowLeft") stepLightbox(-1);
       if (e.key === "ArrowRight") stepLightbox(1);
@@ -965,37 +998,37 @@
       const t = document.getElementById("toast");
       t.textContent = msg;
       t.classList.add("show");
-      clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2200);
+      clearTimeout(window._t);
+      window._t = setTimeout(() => t.classList.remove("show"), 2200);
     }
 
-    function copyText(text, successMsg) {
+    function copyText(txt, msg) {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+        navigator.clipboard.writeText(txt).then(() => showToast(msg)).catch(() => fallback(txt, msg));
       } else {
-        fallbackCopy(text, successMsg);
+        fallback(txt, msg);
       }
     }
 
-    function fallbackCopy(text, successMsg) {
+    function fallback(txt, msg) {
       const ta = document.createElement("textarea");
-      ta.value = text;
+      ta.value = txt;
       ta.style.position = "fixed";
       ta.style.opacity = "0";
       document.body.appendChild(ta);
       ta.select();
       document.execCommand("copy");
       document.body.removeChild(ta);
-      showToast(successMsg);
+      showToast(msg);
+    }
+
+    function copyShare() {
+      copyText(window.location.href, "已复制国际模卡链接");
     }
 
     function copyIntro() {
-      const text = "165cm / 43kg｜性格开朗能喝 · 情绪价值高 · 懂礼貌有分寸 · 善于聊天倾听\n个人 4K 简介页：" + window.location.href;
-      copyText(text, "已复制自我简介与链接");
-    }
-
-    function copyLink() {
-      copyText(window.location.href, "已复制页面链接");
+      const txt = "HEIGHT: 165CM (5'5\") | WEIGHT: 43KG (95LBS)\n性格开朗能喝 · 情绪价值高 · 懂礼貌有分寸 · 善于聊天倾听\n4K 国际模卡链接：" + window.location.href;
+      copyText(txt, "已复制模卡资料与链接");
     }
   </script>
 </body>
