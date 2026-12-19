@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>PERSONAL EDITORIAL · 165cm / 43kg 自我简介</title>
+  <meta name="description" content="165cm · 43kg · 性格开朗能喝 · 情绪价值高 · 懂礼貌有分寸 · 善于聊天倾听 · 4K 国际名模风格个人简介" />
+  <meta property="og:title" content="PERSONAL EDITORIAL · 165cm / 43kg" />
+  <meta property="og:description" content="性格开朗能喝 · 情绪价值高 · 懂礼貌有分寸 · 善于聊天倾听" />
+  <meta property="og:image" content="photos/look_03_lumiere_4k.jpg" />
+  <style>
+    :root {
+      --bg: #09090b;
+      --bg-elevated: #121215;
+      --bg-card: rgba(255, 255, 255, 0.03);
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(212, 188, 146, 0.35);
+      --text: #f5f2eb;
+      --text-muted: #a19d94;
+      --text-dim: #6e6a63;
+      --gold: #d4bc92;
+      --gold-soft: rgba(212, 188, 146, 0.14);
+      --serif: "Didot", "Bodoni MT", "Cormorant Garamond", "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 80% 10%, rgba(212, 188, 146, 0.08), transparent 40%),
+        radial-gradient(circle at 15% 65%, rgba(212, 188, 146, 0.05), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.65;
+    }
+
+    /* Subtle film grain overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 90;
+      opacity: 0.03;
+      background-image: radial-gradient(#ffffff 0.7px, transparent 0.7px);
+      background-size: 4px 4px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Top Masthead */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(9, 9, 11, 0.72);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-family: var(--serif);
+      font-size: 18px;
+      letter-spacing: 0.28em;
+      font-weight: 500;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .pill-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 8px var(--gold);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: rgba(212, 188, 146, 0.08);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero Editorial Section */
+    .hero {
+      padding: 48px 0 64px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: 2px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      aspect-ratio: 3 / 4;
+      cursor: zoom-in;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .hero-visual:hover img {
+      transform: scale(1.03);
+    }
+
+    .hero-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(9, 9, 11, 0) 60%, rgba(9, 9, 11, 0.68) 100%);
+      pointer-events: none;
+    }
+
+    .photo-tag {
+      position: absolute;
+      left: 20px;
+      bottom: 20px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: rgba(245, 242, 235, 0.9);
+      text-transform: uppercase;
+    }
+
+    .photo-tag span.res {
+      padding: 3px 8px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(8px);
+      background: rgba(0, 0, 0, 0.35);
+      color: var(--gold);
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 12px;
+      letter-spacing: 0.28em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 36px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .hero-title {
+      font-family: var(--serif);
+      font-size: clamp(36px, 5vw, 60px);
+      line-height: 1.15;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+      font-weight: 400;
+    }
+
+    .hero-desc {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.9;
+      max-width: 520px;
+    }
+
+    /* Comp Card Vitals Strip */
+    .vitals-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .vital-item {
+      padding: 18px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .vital-item:nth-child(odd) {
+      padding-right: 20px;
+      border-right: 1px solid var(--border);
+    }
+
+    .vital-item:nth-child(even) {
+      padding-left: 24px;
+    }
+
+    .vital-item:nth-child(1),
+    .vital-item:nth-child(2) {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .vital-label {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      color: var(--text-dim);
+      text-transform: uppercase;
+    }
+
+    .vital-value {
+      font-family: var(--serif);
+      font-size: 24px;
+      letter-spacing: 0.06em;
+      color: var(--text);
+    }
+
+    .vital-value small {
+      font-family: var(--sans);
+      font-size: 12px;
+      color: var(--gold);
+      margin-left: 4px;
+      letter-spacing: 0.12em;
+    }
+
+    /* CTA Buttons */
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-top: 4px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--text);
+      color: #09090b;
+      padding: 13px 26px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      border: 1px solid var(--text);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: transparent;
+      color: var(--text);
+      padding: 13px 24px;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    /* Section Header */
+    .section {
+      padding: 64px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .section-kicker {
+      font-size: 11px;
+      letter-spacing: 0.26em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(26px, 3.2vw, 38px);
+      font-weight: 400;
+      letter-spacing: 0.06em;
+    }
+
+    .section-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      max-width: 380px;
+    }
+
+    /* Personality Pillars */
+    .traits-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .trait-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: border-color 0.3s ease, transform 0.3s ease, background 0.3s ease;
+    }
+
+    .trait-card:hover {
+      border-color: var(--border-strong);
+      background: rgba(212, 188, 146, 0.04);
+      transform: translateY(-3px);
+    }
+
+    .trait-num {
+      font-family: var(--serif);
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+    }
+
+    .trait-title {
+      font-size: 17px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+
+    .trait-body {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+
+    /* 4K Lookbook Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .look-card {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      group: true;
+    }
+
+    .look-frame {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      aspect-ratio: 3 / 4;
+      cursor: zoom-in;
+    }
+
+    .look-card.tall .look-frame {
+      aspect-ratio: 2 / 3;
+    }
+
+    .look-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .look-frame:hover img {
+      transform: scale(1.04);
+    }
+
+    .look-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 60%, rgba(9, 9, 11, 0.72) 100%);
+      opacity: 0.85;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+
+    .look-zoom-hint {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      padding: 5px 10px;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--text);
+      background: rgba(9, 9, 11, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(8px);
+    }
+
+    .look-meta {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 2px;
+    }
+
+    .look-name {
+      font-family: var(--serif);
+      font-size: 18px;
+      letter-spacing: 0.08em;
+      color: var(--text);
+    }
+
+    .look-spec {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .look-caption {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      color: var(--text-dim);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+    }
+
+    /* Fullscreen 4K Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(6, 6, 8, 0.96);
+      backdrop-filter: blur(14px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-top {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: linear-gradient(180deg, rgba(6, 6, 8, 0.9), transparent);
+      z-index: 102;
+    }
+
+    .lightbox-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .lightbox-title {
+      font-family: var(--serif);
+      font-size: 17px;
+      letter-spacing: 0.12em;
+      color: var(--text);
+    }
+
+    .lightbox-res {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+    }
+
+    .lightbox-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lb-btn {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 8px 14px;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lb-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .lightbox-stage {
+      max-width: 92vw;
+      max-height: 82vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 32px;
+    }
+
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: 82vh;
+      object-fit: contain;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.8);
+    }
+
+    .lightbox-nav {
+      position: fixed;
+      bottom: 20px;
+      display: flex;
+      gap: 12px;
+      z-index: 102;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text);
+      color: #09090b;
+      padding: 10px 20px;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+      z-index: 120;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 28px 0 48px;
+      }
+      .traits-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .look-card.tall .look-frame {
+        aspect-ratio: 3 / 4;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .topbar-inner {
+        padding: 12px 16px;
+      }
+      .brand-sub {
+        display: none;
+      }
+      .container {
+        padding: 0 16px;
+      }
+      .traits-grid {
+        grid-template-columns: 1fr;
+      }
+      .vital-value {
+        font-size: 20px;
+      }
+      .hero-actions {
+        flex-direction: column;
+      }
+      .btn-primary,
+      .btn-outline {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-title">ATELIER PROFILE</span>
+        <span class="brand-sub">4K EDITORIAL · 2026</span>
+      </div>
+      <div class="nav-actions">
+        <span class="pill-badge"><span class="pill-dot"></span>4K UHD</span>
+        <button class="btn-ghost" onclick="copyLink()">分享链接</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Editorial Split -->
+    <section class="hero">
+      <div class="hero-visual" onclick="openLightbox(2)">
+        <img src="photos/look_03_lumiere_4k.jpg" alt="4K 国际名模质感特写大片" />
+        <div class="photo-tag">
+          <span>LOOK 03 · LUMIÈRE</span>
+          <span class="res">2880 × 3840 · 4K</span>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <div class="eyebrow">PERSONAL COMP CARD · 自我简介</div>
+        <h1 class="hero-title">
+          明媚有度，<br />
+          <em>自在生光</em>
+        </h1>
+        <p class="hero-desc">
+          身高 <strong>165cm</strong>、体重 <strong>43kg</strong>。性格开朗大方、酒量在线，聚会氛围从不冷场；自带高情绪价值，懂得倾听也善于聊天，待人懂礼貌、处事有分寸，在松弛感与分寸感之间恰到好处。
+        </p>
+
+        <div class="vitals-grid">
+          <div class="vital-item">
+            <span class="vital-label">HEIGHT / 身高</span>
+            <span class="vital-value">165<small>CM</small></span>
+          </div>
+          <div class="vital-item">
+            <span class="vital-label">WEIGHT / 体重</span>
+            <span class="vital-value">43<small>KG</small></span>
+          </div>
+          <div class="vital-item">
+            <span class="vital-label">PERSONALITY / 性格</span>
+            <span class="vital-value">开朗能喝</span>
+          </div>
+          <div class="vital-item">
+            <span class="vital-label">PRESENCE / 气质</span>
+            <span class="vital-value">高情绪价值</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="#lookbook">浏览 4K 时尚大片</a>
+          <button class="btn-outline" onclick="copyIntro()">复制自我简介文案</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personality Pillars -->
+    <section class="section" id="traits">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">SIGNATURE TRAITS · 个人特质</div>
+          <h2 class="section-title">关于我的四个关键词</h2>
+        </div>
+        <p class="section-note">既有明媚热烈的氛围感，也有细腻从容的陪伴力。</p>
+      </div>
+
+      <div class="traits-grid">
+        <article class="trait-card">
+          <div class="trait-num">01 / VIBE</div>
+          <h3 class="trait-title">性格开朗 · 能喝尽兴</h3>
+          <p class="trait-body">大方直率、不扭捏，微醺小酌或朋友欢聚都能轻松融入，自带明媚磁场。</p>
+        </article>
+        <article class="trait-card">
+          <div class="trait-num">02 / WARMTH</div>
+          <h3 class="trait-title">高情绪价值</h3>
+          <p class="trait-body">细腻共情、正向回应，相处舒适无压力，把日常相处变成轻松愉悦的体验。</p>
+        </article>
+        <article class="trait-card">
+          <div class="trait-num">03 / GRACE</div>
+          <h3 class="trait-title">懂礼貌 · 有分寸</h3>
+          <p class="trait-body">尊重彼此边界，进退得体、言行有度，既有亲和力也保有恰如其分的质感。</p>
+        </article>
+        <article class="trait-card">
+          <div class="trait-num">04 / DIALOGUE</div>
+          <h3 class="trait-title">善于聊天 · 懂得倾听</h3>
+          <p class="trait-body">接得住话题与笑点，也愿意耐心倾听你的故事，聊天有回应、相处有温度。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4K Editorial Lookbook -->
+    <section class="section" id="lookbook">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">4K EDITORIAL LOOKBOOK · 国际名模画册</div>
+          <h2 class="section-title">4K 超清个人大片</h2>
+        </div>
+        <p class="section-note">点击任意照片可全屏查看 4K 原图细节，并支持一键保存。</p>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="look-card tall">
+          <div class="look-frame" onclick="openLightbox(0)">
+            <img src="photos/look_01_atelier_4k.jpg" alt="LOOK 01 ATELIER 全身大片" loading="lazy" />
+            <div class="look-overlay"></div>
+            <span class="look-zoom-hint">4K 查看</span>
+          </div>
+          <div class="look-meta">
+            <h3 class="look-name">LOOK 01 · ATELIER</h3>
+            <span class="look-spec">2560 × 3840</span>
+          </div>
+          <p class="look-caption">极简工业风秀场空间，纤细修长比例与利落街头高定质感。</p>
+        </article>
+
+        <article class="look-card">
+          <div class="look-frame" onclick="openLightbox(1)">
+            <img src="photos/look_02_salon_4k.jpg" alt="LOOK 02 SALON 复古优雅大片" loading="lazy" />
+            <div class="look-overlay"></div>
+            <span class="look-zoom-hint">4K 查看</span>
+          </div>
+          <div class="look-meta">
+            <h3 class="look-name">LOOK 02 · SALON</h3>
+            <span class="look-spec">2880 × 3840</span>
+          </div>
+          <p class="look-caption">法式暖调沙龙光影，温润松弛的气质与优雅有度的从容感。</p>
+        </article>
+
+        <article class="look-card">
+          <div class="look-frame" onclick="openLightbox(2)">
+            <img src="photos/look_03_lumiere_4k.jpg" alt="LOOK 03 LUMIÈRE 杂志美妆特写" loading="lazy" />
+            <div class="look-overlay"></div>
+            <span class="look-zoom-hint">4K 查看</span>
+          </div>
+          <div class="look-meta">
+            <h3 class="look-name">LOOK 03 · LUMIÈRE</h3>
+            <span class="look-spec">2880 × 3840</span>
+          </div>
+          <p class="look-caption">落日金光建筑光影，国际杂志封面级精致五官与高级质感。</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>PERSONAL EDITORIAL · 165CM / 43KG</span>
+      <span>4K ULTRA HD EDITION · 2026</span>
+    </footer>
+  </main>
+
+  <!-- Fullscreen 4K Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <div class="lightbox-top">
+      <div class="lightbox-info">
+        <span class="lightbox-title" id="lbTitle">LOOK 01 · ATELIER</span>
+        <span class="lightbox-res" id="lbRes">2560 × 3840 · 4K ULTRA HD</span>
+      </div>
+      <div class="lightbox-controls">
+        <a class="lb-btn" id="lbDownload" href="#" download>保存 4K 原图</a>
+        <button class="lb-btn" onclick="closeLightbox()">关闭 ✕</button>
+      </div>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lbImg" src="" alt="4K Preview" />
+    </div>
+    <div class="lightbox-nav">
+      <button class="lb-btn" onclick="stepLightbox(-1)">← 上一张</button>
+      <button class="lb-btn" onclick="stepLightbox(1)">下一张 →</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">已复制</div>
+
+  <script>
+    const looks = [
+      {
+        src: "photos/look_01_atelier_4k.jpg",
+        title: "LOOK 01 · ATELIER",
+        res: "2560 × 3840 · 4K ULTRA HD",
+        filename: "look_01_atelier_4k.jpg"
+      },
+      {
+        src: "photos/look_02_salon_4k.jpg",
+        title: "LOOK 02 · SALON",
+        res: "2880 × 3840 · 4K ULTRA HD",
+        filename: "look_02_salon_4k.jpg"
+      },
+      {
+        src: "photos/look_03_lumiere_4k.jpg",
+        title: "LOOK 03 · LUMIÈRE",
+        res: "2880 × 3840 · 4K ULTRA HD",
+        filename: "look_03_lumiere_4k.jpg"
+      }
+    ];
+
+    let currentIdx = 0;
+
+    function openLightbox(idx) {
+      currentIdx = idx;
+      renderLightbox();
+      document.getElementById("lightbox").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function stepLightbox(delta) {
+      currentIdx = (currentIdx + delta + looks.length) % looks.length;
+      renderLightbox();
+    }
+
+    function renderLightbox() {
+      const item = looks[currentIdx];
+      document.getElementById("lbImg").src = item.src;
+      document.getElementById("lbTitle").textContent = item.title;
+      document.getElementById("lbRes").textContent = item.res;
+      const dl = document.getElementById("lbDownload");
+      dl.href = item.src;
+      dl.download = item.filename;
+    }
+
+    document.addEventListener("keydown", (e) => {
+      const lb = document.getElementById("lightbox");
+      if (!lb.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove("show"), 2200);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      showToast(successMsg);
+    }
+
+    function copyIntro() {
+      const text = "165cm / 43kg｜性格开朗能喝 · 情绪价值高 · 懂礼貌有分寸 · 善于聊天倾听\n个人 4K 简介页：" + window.location.href;
+      copyText(text, "已复制自我简介与链接");
+    }
+
+    function copyLink() {
+      copyText(window.location.href, "已复制页面链接");
+    }
+  </script>
+</body>
+</html>
